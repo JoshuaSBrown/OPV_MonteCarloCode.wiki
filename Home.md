@@ -1,0 +1,3 @@
+Welcome to the OPV_MonteCarloCode wiki!
+
+This code is designed to model charge transport across a conductive organic polymer. The polymer is represented as a series of sites in a cubic lattice. Energies are given to each site based on a Gaussian density of states. Charges populate the sites on one side of the lattice and an electric field is then applied to the system. Charges move by hopping from one site to the other. The rate and probability that a charge will hop to a given site is derived from Marcus Theory. 
