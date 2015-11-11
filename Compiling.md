@@ -1,0 +1,1 @@
+Be aware that you must compile with 64 bit compiler. The memory requirements of the code are large for large systems and easily exceed the 2gb max for 32 bit compilers. I have found that compiling with cygwin on windows works.  
