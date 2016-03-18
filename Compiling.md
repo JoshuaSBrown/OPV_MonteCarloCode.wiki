@@ -12,7 +12,9 @@ This should generate a run.exe file if in windows or a run executable file in un
 To run a simulation you can simply type
 
 Linux/Unix
+
     ./run
 
 Windows
+
     ./run.exe
